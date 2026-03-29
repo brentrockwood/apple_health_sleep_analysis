@@ -1,0 +1,43 @@
+# ── Apple Health export files (your personal data) ────────────────────────────
+export.xml
+export_cda.xml
+electrocardiograms/
+workout-routes/
+
+# ── Extracted CSVs and generated charts (your personal data) ──────────────────
+analysis/
+
+# ── Old / superseded scripts ──────────────────────────────────────────────────
+extract_90days.py
+analyze_rhythms.py
+
+# ── Working notes and article drafts ──────────────────────────────────────────
+notes.md
+article_brief.md
+lab_notes_article.md
+tmux_work_logger.md
+
+# ── Pre-packaged zip (regenerate from source) ─────────────────────────────────
+apple_health_analysis.zip
+
+# ── Claude Code internals ─────────────────────────────────────────────────────
+.claude/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
